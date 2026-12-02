@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-03 | [RayNeo iO レビュー｜1 日が日記と ToDo になる AI グラス](https://senao-routine.github.io/yt-share/20261202RayNeoiO.html) | https://senao-routine.github.io/yt-share/20261202RayNeoiO.html |
 | 2026-11-28 | [Claude Duet 使い方｜便利な機能10選を自分の仕事で試した（Grok Bot・Dotsとも採点）](https://senao-routine.github.io/yt-share/20261128ClaudeDuet.html) | https://senao-routine.github.io/yt-share/20261128ClaudeDuet.html |
 | 2026-11-28 | [Claude アプリ 作り方｜配る前の許可 3 段](https://senao-routine.github.io/yt-share/20261128ClaudeApps.html) | https://senao-routine.github.io/yt-share/20261128ClaudeApps.html |
 | 2026-11-27 | [未入金の朝まとめキット](https://senao-routine.github.io/yt-share/20261127PayPal%E6%9C%AA%E5%85%A5%E9%87%91_gift.html) | https://senao-routine.github.io/yt-share/20261127PayPal%E6%9C%AA%E5%85%A5%E9%87%91_gift.html |
