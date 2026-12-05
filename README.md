@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-06 | [HeyGen Avatar 6 の使い方｜写真1枚のAIアバターが日本語で身ぶりまで](https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6.html) | https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6.html |
 | 2026-12-06 | [手元AIスターターキット](https://senao-routine.github.io/yt-share/20261204Qwen4_gift.html) | https://senao-routine.github.io/yt-share/20261204Qwen4_gift.html |
 | 2026-12-06 | [Qwen4をローカルで動かす｜27Bの後継35B-A3BをMacで試した・Claude Codeまで無料](https://senao-routine.github.io/yt-share/20261204Qwen4.html) | https://senao-routine.github.io/yt-share/20261204Qwen4.html |
 | 2026-12-04 | [英会話の相手キット](https://senao-routine.github.io/yt-share/20261204Gemini4Live_gift.html) | https://senao-routine.github.io/yt-share/20261204Gemini4Live_gift.html |
