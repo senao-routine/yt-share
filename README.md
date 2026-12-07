@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-08 | [係を足すキット（AI オフィスの部屋に、自分の Bot を「係」として座らせる道具）](https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88_gift.html) | https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88_gift.html |
 | 2026-12-08 | [AIオフィスを3手で入れる｜AI社員が何人いても“誰が止まってる？”が1部屋で分かる](https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88.html) | https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88.html |
 | 2026-12-07 | [作業の値段メーター](https://senao-routine.github.io/yt-share/20261207MiniMaxM4_gift.html) | https://senao-routine.github.io/yt-share/20261207MiniMaxM4_gift.html |
 | 2026-12-07 | [MiniMax M4の使い方と料金｜Claude Codeで動かして、同じ11題でFable 5.2と比べた](https://senao-routine.github.io/yt-share/20261207MiniMaxM4.html) | https://senao-routine.github.io/yt-share/20261207MiniMaxM4.html |
