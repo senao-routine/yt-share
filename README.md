@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-07 | [MiniMax M4の使い方と料金｜Claude Codeで動かして、同じ11題でFable 5.2と比べた](https://senao-routine.github.io/yt-share/20261207MiniMaxM4.html) | https://senao-routine.github.io/yt-share/20261207MiniMaxM4.html |
 | 2026-12-06 | [アバター台本キット](https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6_gift.html) | https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6_gift.html |
 | 2026-12-06 | [HeyGen Avatar 6 の使い方｜写真1枚のAIアバターが日本語で身ぶりまで](https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6.html) | https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6.html |
 | 2026-12-06 | [手元AIスターターキット](https://senao-routine.github.io/yt-share/20261204Qwen4_gift.html) | https://senao-routine.github.io/yt-share/20261204Qwen4_gift.html |
