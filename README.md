@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-09 | [動画AIの比べ台キット](https://senao-routine.github.io/yt-share/20261209HappyWan_gift.html) | https://senao-routine.github.io/yt-share/20261209HappyWan_gift.html |
 | 2026-12-09 | [HappyWan（Wan 4.0）の使い方と料金｜「全員無料」の本当の条件と3つの動画AIの比べ](https://senao-routine.github.io/yt-share/20261209HappyWan.html) | https://senao-routine.github.io/yt-share/20261209HappyWan.html |
 | 2026-12-08 | [係を足すキット（AI オフィスの部屋に、自分の Bot を「係」として座らせる道具）](https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88_gift.html) | https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88_gift.html |
 | 2026-12-08 | [AIオフィスを3手で入れる｜AI社員が何人いても“誰が止まってる？”が1部屋で分かる](https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88.html) | https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88.html |
