@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-12 | [声の採点キット（Simeji PC 用の辞書の語つき）](https://senao-routine.github.io/yt-share/20261126SimejiPC_gift.html) | https://senao-routine.github.io/yt-share/20261126SimejiPC_gift.html |
 | 2026-12-11 | [記事から動画の設計書キット](https://senao-routine.github.io/yt-share/20261211CutBay_gift.html) | https://senao-routine.github.io/yt-share/20261211CutBay_gift.html |
 | 2026-12-11 | [CutBay 使い方｜ブログ記事のURLを貼るだけで、AIが解説動画を1本作った【AI動画作成】](https://senao-routine.github.io/yt-share/20261211CutBay.html) | https://senao-routine.github.io/yt-share/20261211CutBay.html |
 | 2026-12-10 | [Claude Code アプリ化｜作ったツールが4手から1クリックに、閉じたらサーバーも止まる](https://senao-routine.github.io/yt-share/20261210Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96.html) | https://senao-routine.github.io/yt-share/20261210Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96.html |
