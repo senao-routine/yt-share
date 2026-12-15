@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-15 | [AI操作の練習ドリル](https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive_gift.html) | https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive_gift.html |
 | 2026-12-15 | [ChatGPT Skydiveの使い方｜声でMacを操作するAIに事務作業5つを任せて、手作業と比べた](https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive.html) | https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive.html |
 | 2026-12-13 | [朝の定例キット](https://senao-routine.github.io/yt-share/20261213GeminiAgent_gift.html) | https://senao-routine.github.io/yt-share/20261213GeminiAgent_gift.html |
 | 2026-12-13 | [Gemini agentの使い方｜毎朝の定例を任せて手作業と比べる方法、minisと日本での始め方](https://senao-routine.github.io/yt-share/20261213GeminiAgent.html) | https://senao-routine.github.io/yt-share/20261213GeminiAgent.html |
