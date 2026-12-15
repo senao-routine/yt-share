@@ -10,6 +10,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 |---|---|---|
 | 2026-12-15 | [AI操作の練習ドリル](https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive_gift.html) | https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive_gift.html |
 | 2026-12-15 | [ChatGPT Skydiveの使い方｜声でMacを操作するAIに事務作業5つを任せて、手作業と比べる](https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive.html) | https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive.html |
+| 2026-12-15 | [Gemini Transcribe 1の使い方｜録音を入れるだけで議事録まで自動、いつもの文字起こしと誤字を数えた](https://senao-routine.github.io/yt-share/20261212GeminiTranscribe1.html) | https://senao-routine.github.io/yt-share/20261212GeminiTranscribe1.html |
 | 2026-12-13 | [朝の定例キット](https://senao-routine.github.io/yt-share/20261213GeminiAgent_gift.html) | https://senao-routine.github.io/yt-share/20261213GeminiAgent_gift.html |
 | 2026-12-13 | [Gemini agentの使い方｜毎朝の定例を任せて手作業と比べる方法、minisと日本での始め方](https://senao-routine.github.io/yt-share/20261213GeminiAgent.html) | https://senao-routine.github.io/yt-share/20261213GeminiAgent.html |
 | 2026-12-12 | [動かないHTMLを1回で直すキット](https://senao-routine.github.io/yt-share/20261212GPT63Astra_gift.html) | https://senao-routine.github.io/yt-share/20261212GPT63Astra_gift.html |
