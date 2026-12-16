@@ -11,6 +11,8 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 | 2026-12-16 | [一晩おまかせキット](https://senao-routine.github.io/yt-share/20261215GPT63Astra24h_gift.html) | https://senao-routine.github.io/yt-share/20261215GPT63Astra24h_gift.html |
 | 2026-12-16 | [画像の案出しキット](https://senao-routine.github.io/yt-share/20261215FLUX31Image_gift.html) | https://senao-routine.github.io/yt-share/20261215FLUX31Image_gift.html |
 | 2026-12-16 | [FLUX 3.1の使い方｜1枚3秒の画像AIでサムネ案20枚を22秒で作って選ぶ](https://senao-routine.github.io/yt-share/20261215FLUX31Image.html) | https://senao-routine.github.io/yt-share/20261215FLUX31Image.html |
+| 2026-12-16 | [3Dショット設計キット](https://senao-routine.github.io/yt-share/20261215AstraBlender_gift.html) | https://senao-routine.github.io/yt-share/20261215AstraBlender_gift.html |
+| 2026-12-16 | [Blender AIで映像の1ショット｜GPT-6.3 Astraが動画生成なしで広告を作った方法](https://senao-routine.github.io/yt-share/20261215AstraBlender.html) | https://senao-routine.github.io/yt-share/20261215AstraBlender.html |
 | 2026-12-15 | [AI操作の練習ドリル](https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive_gift.html) | https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive_gift.html |
 | 2026-12-15 | [ChatGPT Skydiveの使い方｜声でMacを操作するAIに事務作業5つを任せて、手作業と比べる](https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive.html) | https://senao-routine.github.io/yt-share/20261215ChatGPTSkydive.html |
 | 2026-12-15 | [Gemini Transcribe 1の使い方｜録音を入れるだけで議事録まで自動、いつもの文字起こしと誤字を数えた](https://senao-routine.github.io/yt-share/20261212GeminiTranscribe1.html) | https://senao-routine.github.io/yt-share/20261212GeminiTranscribe1.html |
