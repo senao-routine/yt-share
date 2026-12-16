@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-16 | [PixVerse V7の使い方｜台本を秒割りにして60秒の動画を1回で作る（0.1秒の指定は効くのか）](https://senao-routine.github.io/yt-share/20261216PixVerseV7.html) | https://senao-routine.github.io/yt-share/20261216PixVerseV7.html |
 | 2026-12-16 | [GPT-6.3 Astra Persistent モードの使い方｜12 時間任せたら、1 時間 28 分で完成した](https://senao-routine.github.io/yt-share/20261216GPT63AstraPersistent.html) | https://senao-routine.github.io/yt-share/20261216GPT63AstraPersistent.html |
 | 2026-12-16 | [ウィジェットの頼み文キット](https://senao-routine.github.io/yt-share/20261216ClaudeWidget_gift.html) | https://senao-routine.github.io/yt-share/20261216ClaudeWidget_gift.html |
 | 2026-12-16 | [Claude ウィジェットの作り方｜一言頼むだけでiPhoneのホーム画面に自分専用の道具が置ける](https://senao-routine.github.io/yt-share/20261216ClaudeWidget.html) | https://senao-routine.github.io/yt-share/20261216ClaudeWidget.html |
