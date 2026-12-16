@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-16 | [GPT-6.3 Astra Persistent モードの使い方｜12 時間任せたら、1 時間 28 分で完成した](https://senao-routine.github.io/yt-share/20261216GPT63AstraPersistent.html) | https://senao-routine.github.io/yt-share/20261216GPT63AstraPersistent.html |
 | 2026-12-16 | [一晩おまかせキット](https://senao-routine.github.io/yt-share/20261215GPT63Astra24h_gift.html) | https://senao-routine.github.io/yt-share/20261215GPT63Astra24h_gift.html |
 | 2026-12-16 | [画像の案出しキット](https://senao-routine.github.io/yt-share/20261215FLUX31Image_gift.html) | https://senao-routine.github.io/yt-share/20261215FLUX31Image_gift.html |
 | 2026-12-16 | [FLUX 3.1の使い方｜1枚3秒の画像AIでサムネ案20枚を22秒で作って選ぶ](https://senao-routine.github.io/yt-share/20261215FLUX31Image.html) | https://senao-routine.github.io/yt-share/20261215FLUX31Image.html |
