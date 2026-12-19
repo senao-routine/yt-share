@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-19 | [声のAIの会話力テスト](https://senao-routine.github.io/yt-share/20261217GeminiLiveDuplex1_gift.html) | https://senao-routine.github.io/yt-share/20261217GeminiLiveDuplex1_gift.html |
 | 2026-12-19 | [Gemini Live Duplex 1の使い方｜話しながら聞くAIは日本語でいける？英会話の相手と8問テストで比べた](https://senao-routine.github.io/yt-share/20261217GeminiLiveDuplex1.html) | https://senao-routine.github.io/yt-share/20261217GeminiLiveDuplex1.html |
 | 2026-12-18 | [声で話せるAIアシスタントキット](https://senao-routine.github.io/yt-share/20261217FishRealtime1Mini_gift.html) | https://senao-routine.github.io/yt-share/20261217FishRealtime1Mini_gift.html |
 | 2026-12-18 | [Fish Audio の使い方｜Realtime1-Mini で日本語で話せる AI を作る・読み上げの S3 Pro は 12 月まで 0 円](https://senao-routine.github.io/yt-share/20261217FishRealtime1Mini.html) | https://senao-routine.github.io/yt-share/20261217FishRealtime1Mini.html |
