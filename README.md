@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-20 | [声で書く下書きキット](https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite_gift.html) | https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite_gift.html |
 | 2026-12-20 | [Claude 音声入力「quick write」の使い方｜話すだけでメールの返事が入る【無料・Mac】](https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite.html) | https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite.html |
 | 2026-12-19 | [ショート量産の設定キット](https://senao-routine.github.io/yt-share/20261219MuseVideo2_gift.html) | https://senao-routine.github.io/yt-share/20261219MuseVideo2_gift.html |
 | 2026-12-19 | [Muse Video 2 の使い方｜1 文で 30 秒の音つき動画を日本から作る（日本語のセリフと料金も）](https://senao-routine.github.io/yt-share/20261219MuseVideo2.html) | https://senao-routine.github.io/yt-share/20261219MuseVideo2.html |
