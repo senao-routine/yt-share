@@ -9,6 +9,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 | 公開日 | タイトル | URL |
 |---|---|---|
 | 2026-12-22 | [どの設定で足りるかキット](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56_gift.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56_gift.html |
+| 2026-12-22 | [Claude 無料の使い方｜赤ペンだらけのプリントが写真1枚で直る（Sonnet 5.6）](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu.html |
 | 2026-12-22 | [Claude Opus 5.6とSonnet 5.6の使い方｜軽い設定で足りる？](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56.html |
 | 2026-12-20 | [声で書く下書きキット](https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite_gift.html) | https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite_gift.html |
 | 2026-12-20 | [Claude 音声入力「quick write」の使い方｜話すだけでメールの返事が入る【無料・Mac】](https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite.html) | https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite.html |
