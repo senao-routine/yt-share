@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-24 | [道具のアプリ化キット](https://senao-routine.github.io/yt-share/20261224Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96_gift.html) | https://senao-routine.github.io/yt-share/20261224Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96_gift.html |
 | 2026-12-22 | [どの設定で足りるかキット](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56_gift.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56_gift.html |
 | 2026-12-22 | [赤ペン直しの指示文と早見表](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu_gift.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu_gift.html |
 | 2026-12-22 | [Claude 無料の使い方｜赤ペンだらけのプリントが写真1枚で直る（Sonnet 5.6）](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu.html |
