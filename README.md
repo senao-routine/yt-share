@@ -41,17 +41,17 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 | 2026-12-13 | [Gemini agentの使い方｜毎朝の定例を任せて手作業と比べる方法、minisと日本での始め方](https://senao-routine.github.io/yt-share/20261213GeminiAgent.html) | https://senao-routine.github.io/yt-share/20261213GeminiAgent.html |
 | 2026-12-12 | [動かないHTMLを1回で直すキット](https://senao-routine.github.io/yt-share/20261212GPT63Astra_gift.html) | https://senao-routine.github.io/yt-share/20261212GPT63Astra_gift.html |
 | 2026-12-12 | [【18課題で検証】GPT-6.3 Astra は Fable 5.2 を超えたのか｜料金・使い方と乗り換えの判断](https://senao-routine.github.io/yt-share/20261212GPT63Astra.html) | https://senao-routine.github.io/yt-share/20261212GPT63Astra.html |
-| 2026-12-12 | [動画AIの比べ台キット](https://senao-routine.github.io/yt-share/20261209HappyWan_gift.html) | https://senao-routine.github.io/yt-share/20261209HappyWan_gift.html |
-| 2026-12-12 | [HappyWan（Wan 4.0）の使い方と料金｜「全員無料」の本当の条件と3つの動画AIの比べ](https://senao-routine.github.io/yt-share/20261209HappyWan.html) | https://senao-routine.github.io/yt-share/20261209HappyWan.html |
-| 2026-12-12 | [作業の値段メーター](https://senao-routine.github.io/yt-share/20261207MiniMaxM4_gift.html) | https://senao-routine.github.io/yt-share/20261207MiniMaxM4_gift.html |
-| 2026-12-12 | [MiniMax M4の使い方と料金｜Claude Codeで動かして、同じ11題でFable 5.2と比べた](https://senao-routine.github.io/yt-share/20261207MiniMaxM4.html) | https://senao-routine.github.io/yt-share/20261207MiniMaxM4.html |
-| 2026-12-12 | [アバター台本キット](https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6_gift.html) | https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6_gift.html |
 | 2026-12-12 | [声の採点キット（Simeji PC 用の辞書の語つき）](https://senao-routine.github.io/yt-share/20261126SimejiPC_gift.html) | https://senao-routine.github.io/yt-share/20261126SimejiPC_gift.html |
 | 2026-12-11 | [記事から動画の設計書キット](https://senao-routine.github.io/yt-share/20261211CutBay_gift.html) | https://senao-routine.github.io/yt-share/20261211CutBay_gift.html |
 | 2026-12-11 | [CutBay 使い方｜ブログ記事のURLを貼るだけで、AIが解説動画を1本作った【AI動画作成】](https://senao-routine.github.io/yt-share/20261211CutBay.html) | https://senao-routine.github.io/yt-share/20261211CutBay.html |
 | 2026-12-10 | [Claude Code アプリ化｜作ったツールが4手から1クリックに、閉じたらサーバーも止まる](https://senao-routine.github.io/yt-share/20261210Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96.html) | https://senao-routine.github.io/yt-share/20261210Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96.html |
+| 2026-12-09 | [動画AIの比べ台キット](https://senao-routine.github.io/yt-share/20261209HappyWan_gift.html) | https://senao-routine.github.io/yt-share/20261209HappyWan_gift.html |
+| 2026-12-09 | [HappyWan（Wan 4.0）の使い方と料金｜「全員無料」の本当の条件と3つの動画AIの比べ](https://senao-routine.github.io/yt-share/20261209HappyWan.html) | https://senao-routine.github.io/yt-share/20261209HappyWan.html |
 | 2026-12-08 | [係を足すキット（AI オフィスの部屋に、自分の Bot を「係」として座らせる道具）](https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88_gift.html) | https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88_gift.html |
 | 2026-12-08 | [AIオフィスを3手で入れる｜AI社員が何人いても“誰が止まってる？”が1部屋で分かる](https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88.html) | https://senao-routine.github.io/yt-share/20261204AI%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E6%9C%80%E6%96%B0%E7%89%88.html |
+| 2026-12-07 | [作業の値段メーター](https://senao-routine.github.io/yt-share/20261207MiniMaxM4_gift.html) | https://senao-routine.github.io/yt-share/20261207MiniMaxM4_gift.html |
+| 2026-12-07 | [MiniMax M4の使い方と料金｜Claude Codeで動かして、同じ11題でFable 5.2と比べた](https://senao-routine.github.io/yt-share/20261207MiniMaxM4.html) | https://senao-routine.github.io/yt-share/20261207MiniMaxM4.html |
+| 2026-12-06 | [アバター台本キット](https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6_gift.html) | https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6_gift.html |
 | 2026-12-06 | [HeyGen Avatar 6 の使い方｜写真1枚のAIアバターが日本語で身ぶりまで](https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6.html) | https://senao-routine.github.io/yt-share/20261206HeyGenAvatar6.html |
 | 2026-12-06 | [手元AIスターターキット](https://senao-routine.github.io/yt-share/20261204Qwen4_gift.html) | https://senao-routine.github.io/yt-share/20261204Qwen4_gift.html |
 | 2026-12-06 | [Qwen4をローカルで動かす｜27Bの後継35B-A3BをMacで試した・Claude Codeまで無料](https://senao-routine.github.io/yt-share/20261204Qwen4.html) | https://senao-routine.github.io/yt-share/20261204Qwen4.html |
