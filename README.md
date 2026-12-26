@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-26 | [マイクの雑音チェックキット](https://senao-routine.github.io/yt-share/20261226NuroumOpenEar_gift.html) | https://senao-routine.github.io/yt-share/20261226NuroumOpenEar_gift.html |
 | 2026-12-26 | [Nuroum OpenEar Pro 2 レビュー｜駅のホームの雑音をAIがカット、相手に届く声を聞き比べ](https://senao-routine.github.io/yt-share/20261226NuroumOpenEar.html) | https://senao-routine.github.io/yt-share/20261226NuroumOpenEar.html |
 | 2026-12-25 | [Claude プロンプトの書き方｜念押しを消したら、同じ答えで、使う量がほぼ半分に](https://senao-routine.github.io/yt-share/20261225PromptAudit.html) | https://senao-routine.github.io/yt-share/20261225PromptAudit.html |
 | 2026-12-25 | [強さ選びと費用くらべキット](https://senao-routine.github.io/yt-share/20261219GeminiHelium_gift.html) | https://senao-routine.github.io/yt-share/20261219GeminiHelium_gift.html |
