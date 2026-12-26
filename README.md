@@ -10,6 +10,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 |---|---|---|
 | 2026-12-26 | [マイクの雑音チェックキット](https://senao-routine.github.io/yt-share/20261226NuroumOpenEar_gift.html) | https://senao-routine.github.io/yt-share/20261226NuroumOpenEar_gift.html |
 | 2026-12-26 | [Nuroum OpenEar Pro 2 レビュー｜駅のホームの雑音をAIがカット、相手に届く声を聞き比べ](https://senao-routine.github.io/yt-share/20261226NuroumOpenEar.html) | https://senao-routine.github.io/yt-share/20261226NuroumOpenEar.html |
+| 2026-12-26 | [Claude Codeの「直しました」は信じていい？頼み方3つを比べた](https://senao-routine.github.io/yt-share/20261226ClaudeCode%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D.html) | https://senao-routine.github.io/yt-share/20261226ClaudeCode%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D.html |
 | 2026-12-25 | [Claude プロンプトの書き方｜念押しを消したら、同じ答えで、使う量がほぼ半分に](https://senao-routine.github.io/yt-share/20261225PromptAudit.html) | https://senao-routine.github.io/yt-share/20261225PromptAudit.html |
 | 2026-12-25 | [強さ選びと費用くらべキット](https://senao-routine.github.io/yt-share/20261219GeminiHelium_gift.html) | https://senao-routine.github.io/yt-share/20261219GeminiHelium_gift.html |
 | 2026-12-24 | [道具のアプリ化キット](https://senao-routine.github.io/yt-share/20261224Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96_gift.html) | https://senao-routine.github.io/yt-share/20261224Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96_gift.html |
