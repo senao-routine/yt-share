@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-28 | [無料の音声入力をMacに作る｜Haasで有料アプリ（Aqua Voice・Typeless）の代わりになる？](https://senao-routine.github.io/yt-share/20261228Haas.html) | https://senao-routine.github.io/yt-share/20261228Haas.html |
 | 2026-12-28 | [しゃべる画像の下ごしらえキット](https://senao-routine.github.io/yt-share/20261130HitPawEdimakor_gift.html) | https://senao-routine.github.io/yt-share/20261130HitPawEdimakor_gift.html |
 | 2026-12-27 | [手元AIスターターキット](https://senao-routine.github.io/yt-share/20261228MuseGlimmer15_gift.html) | https://senao-routine.github.io/yt-share/20261228MuseGlimmer15_gift.html |
 | 2026-12-27 | [Muse Glimmer 1.5 をローカルで動かす｜無料で落とせる AI 5 つから自分の Mac に合う物の選び方](https://senao-routine.github.io/yt-share/20261228MuseGlimmer15.html) | https://senao-routine.github.io/yt-share/20261228MuseGlimmer15.html |
