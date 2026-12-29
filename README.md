@@ -23,8 +23,6 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 | 2026-12-25 | [強さ選びと費用くらべキット](https://senao-routine.github.io/yt-share/20261219GeminiHelium_gift.html) | https://senao-routine.github.io/yt-share/20261219GeminiHelium_gift.html |
 | 2026-12-24 | [道具のアプリ化キット](https://senao-routine.github.io/yt-share/20261224Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96_gift.html) | https://senao-routine.github.io/yt-share/20261224Dock%E3%82%A2%E3%83%97%E3%83%AA%E5%8C%96_gift.html |
 | 2026-12-22 | [どの設定で足りるかキット](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56_gift.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56_gift.html |
-| 2026-12-22 | [赤ペン直しの指示文と早見表](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu_gift.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu_gift.html |
-| 2026-12-22 | [Claude 無料の使い方｜赤ペンだらけのプリントが写真1枚で直る（Sonnet 5.6）](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56Edu.html |
 | 2026-12-22 | [Claude Opus 5.6とSonnet 5.6の使い方｜軽い設定で足りる？](https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56.html) | https://senao-routine.github.io/yt-share/20261222ClaudeOpus56Sonnet56.html |
 | 2026-12-22 | [3Dモデルの見せ台キット](https://senao-routine.github.io/yt-share/20261203Meshy_gift.html) | https://senao-routine.github.io/yt-share/20261203Meshy_gift.html |
 | 2026-12-20 | [声で書く下書きキット](https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite_gift.html) | https://senao-routine.github.io/yt-share/20261219ClaudeQuickWrite_gift.html |
@@ -101,7 +99,6 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 | 2026-10-26 | [Fish Audio Drama 3の使い方 ｜Routine Labo](https://senao-routine.github.io/yt-share/20261026FishAudioDrama3.html) | https://senao-routine.github.io/yt-share/20261026FishAudioDrama3.html |
 | 2026-10-24 | [iPhone Duo レビュー](https://senao-routine.github.io/yt-share/20261023iPhoneDuo.html) | https://senao-routine.github.io/yt-share/20261023iPhoneDuo.html |
 | 2026-10-24 | [iPhone Duo 早見表](https://senao-routine.github.io/yt-share/20261023-iphone-duo-kit.html) | https://senao-routine.github.io/yt-share/20261023-iphone-duo-kit.html |
-| 2026-10-23 | [PHP脆弱性 先生がやること](https://senao-routine.github.io/yt-share/20261022SecurityUpdateEdu.html) | https://senao-routine.github.io/yt-share/20261022SecurityUpdateEdu.html |
 | 2026-10-22 | [PHP脆弱性 立場別にやること](https://senao-routine.github.io/yt-share/20261022SecurityUpdate.html) | https://senao-routine.github.io/yt-share/20261022SecurityUpdate.html |
 | 2026-10-22 | [AIセキュリティ点検プロンプト集](https://senao-routine.github.io/yt-share/20261022-ai-security-prompts.html) | https://senao-routine.github.io/yt-share/20261022-ai-security-prompts.html |
 | 2026-10-21 | [Muse Wonder は Claude Opus 5.5 を超えたのか](https://senao-routine.github.io/yt-share/20261019MuseWonder.html) | https://senao-routine.github.io/yt-share/20261019MuseWonder.html |
@@ -113,9 +110,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 | 2026-10-14 | [Gemini 4 Argon は Claude Opus 5.5 を超えたのか](https://senao-routine.github.io/yt-share/20261014Gemini4Argon.html) | https://senao-routine.github.io/yt-share/20261014Gemini4Argon.html |
 | 2026-10-13 | [Claude Code mods ― ターミナルの中に「司令席」を作った](https://senao-routine.github.io/yt-share/20261013ClaudeCodeMods.html) | https://senao-routine.github.io/yt-share/20261013ClaudeCodeMods.html |
 | 2026-10-09 | [Claude Haiku 5.5 の料金10分の1は本当か](https://senao-routine.github.io/yt-share/20261009ClaudeHaiku55.html) | https://senao-routine.github.io/yt-share/20261009ClaudeHaiku55.html |
-| 2026-10-08 | [Nano Banana 2.1の使い方【先生向け】 ― Pro・2との違いと、授業の図・掲示物・学級のキャラの作り方](https://senao-routine.github.io/yt-share/20261008NanoBanana21Edu.html) | https://senao-routine.github.io/yt-share/20261008NanoBanana21Edu.html |
 | 2026-10-07 | [Nano Banana 2.1を実測 ｜Routine Labo](https://senao-routine.github.io/yt-share/20261007NanoBanana21.html) | https://senao-routine.github.io/yt-share/20261007NanoBanana21.html |
-| 2026-10-07 | [Gemini スキルの使い方【先生向け】 ― 学級通信・確認テスト・音声メモから授業スライドを「/」1行で](https://senao-routine.github.io/yt-share/20261007GeminiSkillsEdu.html) | https://senao-routine.github.io/yt-share/20261007GeminiSkillsEdu.html |
 | 2026-10-07 | [Gemini スキルの使い方 ― Gem 廃止で何が変わる？収録した動画のまとめと、声だけのスライド作りを「/」1行で](https://senao-routine.github.io/yt-share/20261007GeminiSkills.html) | https://senao-routine.github.io/yt-share/20261007GeminiSkills.html |
 | 2026-10-07 | [AZ8の使い方 ｜Routine Labo](https://senao-routine.github.io/yt-share/20261007AZ8.html) | https://senao-routine.github.io/yt-share/20261007AZ8.html |
 | 2026-10-06 | [Premiere Pro 自動編集 ― AI エージェントに「動画編集して」は通らなかった。先に渡す3つのファイル](https://senao-routine.github.io/yt-share/20261006PremiereAutoEdit.html) | https://senao-routine.github.io/yt-share/20261006PremiereAutoEdit.html |
@@ -138,7 +133,6 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 | 2026-09-16 | [Typeless 完全ガイド｜言い間違いが消える音声入力の使い方と安全性](https://senao-routine.github.io/yt-share/20260916Typeless.html) | https://senao-routine.github.io/yt-share/20260916Typeless.html |
 | 2026-09-16 | [GPT-6 Astraで3Dを作らせる｜HTML1枚で京都に353棟が建った](https://senao-routine.github.io/yt-share/20260916GPT6Astra3D.html) | https://senao-routine.github.io/yt-share/20260916GPT6Astra3D.html |
 | 2026-09-16 | [GPT-6 Astraで作る、動くWebサイト｜Routine Labo](https://senao-routine.github.io/yt-share/20260915GPT6AstraWeb.html) | https://senao-routine.github.io/yt-share/20260915GPT6AstraWeb.html |
-| 2026-09-15 | [Google Antigravity 完全ガイド｜Gemini CLI 終了後の入門（2026年9月版）](https://senao-routine.github.io/yt-share/20260915GoogleAntigravity.html) | https://senao-routine.github.io/yt-share/20260915GoogleAntigravity.html |
 | 2026-09-10 | [DeepSeek V4.1 Flash は本当に安いのか](https://senao-routine.github.io/yt-share/20260912DeepSeekV41Flash.html) | https://senao-routine.github.io/yt-share/20260912DeepSeekV41Flash.html |
 | 2026-09-09 | [GPT Image 2.5 を実測する｜「API料金2倍」は誤報だった](https://senao-routine.github.io/yt-share/20260910GPTImage25.html) | https://senao-routine.github.io/yt-share/20260910GPTImage25.html |
 | 2026-09-09 | [ChatGPTのサブスクだけでゲームを作り、その値段を数えた — Routine Labo](https://senao-routine.github.io/yt-share/20260908AstraCost.html) | https://senao-routine.github.io/yt-share/20260908AstraCost.html |
@@ -150,7 +144,6 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 | 2026-09-02 | [Claude Fable 5.1 を前世代と比べる — 台本プレビュー](https://senao-routine.github.io/yt-share/20260902ClaudeFable51.html) | https://senao-routine.github.io/yt-share/20260902ClaudeFable51.html |
 | 2026-09-01 | [潰れた文字はAIで読めるのか — 画像高画質化の実力を測る](https://senao-routine.github.io/yt-share/20260815FotorPea.html) | https://senao-routine.github.io/yt-share/20260815FotorPea.html |
 | 2026-08-28 | [Qwen3.8-Flash と GLM-5.3-Flash はどっちを選ぶか](https://senao-routine.github.io/yt-share/20260828Qwen38Flash.html) | https://senao-routine.github.io/yt-share/20260828Qwen38Flash.html |
-| 2026-08-27 | [オープンウェイトとは何か｜手元で動くAIの選び方](https://senao-routine.github.io/yt-share/20260827OpenWeight.html) | https://senao-routine.github.io/yt-share/20260827OpenWeight.html |
 | 2026-08-27 | [GLM-5.3-Flash（ox-alphaの正体）｜Routine Labo](https://senao-routine.github.io/yt-share/20260827GLM53Flash.html) | https://senao-routine.github.io/yt-share/20260827GLM53Flash.html |
 | 2026-08-23 | [AI動画編集ソフトの単価を数える — HitPaw Edimakor](https://senao-routine.github.io/yt-share/20260823Edimakor.html) | https://senao-routine.github.io/yt-share/20260823Edimakor.html |
 | 2026-08-19 | [DeepSeek V4 Pro 0813｜落とせるのに、動かせない](https://senao-routine.github.io/yt-share/20260821DeepSeekV4Pro.html) | https://senao-routine.github.io/yt-share/20260821DeepSeekV4Pro.html |
@@ -179,7 +172,6 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 | 2026-07-18 | [Kimi K3 徹底検証｜UIはFable 5超え？使い方・料金と5本勝負 — Routine Labo](https://senao-routine.github.io/yt-share/20260718KimiK3.html) | https://senao-routine.github.io/yt-share/20260718KimiK3.html |
 | 2026-07-17 | [ルーティンラボ 公式マイページ｜AIとITを、毎日を変える武器に](https://senao-routine.github.io/yt-share/routinelabo-mypage.html) | https://senao-routine.github.io/yt-share/routinelabo-mypage.html |
 | 2026-07-17 | [モデルとエフォートの違い｜同じプログラムを作らせて検証｜Routine Labo](https://senao-routine.github.io/yt-share/20260717model-effort.html) | https://senao-routine.github.io/yt-share/20260717model-effort.html |
-| 2026-07-15 | [Geminiで資料作成｜話しかけるだけで職員会議の資料が完成 — AIの教科書](https://senao-routine.github.io/yt-share/20260715Gemini.html) | https://senao-routine.github.io/yt-share/20260715Gemini.html |
 | 2026-07-15 | [複数のAIを“オフィス”で可視化する｜Routine Labo](https://senao-routine.github.io/yt-share/20260715AIoffice.html) | https://senao-routine.github.io/yt-share/20260715AIoffice.html |
 | 2026-07-15 | [「AIオフィス」を自分で作る コピペ・プロンプト集｜Routine Labo](https://senao-routine.github.io/yt-share/20260715AIoffice-prompts.html) | https://senao-routine.github.io/yt-share/20260715AIoffice-prompts.html |
 | 2026-07-11 | [Grok 4.5 徹底検証 ｜ Routine Labo](https://senao-routine.github.io/yt-share/20260711grok45.html) | https://senao-routine.github.io/yt-share/20260711grok45.html |
