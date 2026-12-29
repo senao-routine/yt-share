@@ -44,7 +44,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
 <header><div class="kicker">ROUTINE LABO ／ 2026年10月22日版</div><h1>AIにそのまま貼るセキュリティ点検プロンプト集</h1>
 <ul class="toc"><li><a href="#A1"><b>A1</b>自分の環境に合わせた「今週やること」を作る</a></li><li><a href="#A2"><b>A2</b>毎朝のセキュリティ係（Grok・ChatGPT の定期タスクに登録）</a></li><li><a href="#A3"><b>A3</b>学校や会社のサイトを管理している人へ、確認の連絡を書く</a></li><li><a href="#A4"><b>A4</b>2段階認証を入れる場所を棚卸しする</a></li><li><a href="#B1"><b>B1</b>パソコンの点検（Node.js・Chrome・OS・PHP）</a></li><li><a href="#B2"><b>B2</b>AI エージェント自身の安全設定の点検</a></li><li><a href="#C1"><b>C1</b>外からの点検（ログイン不要）</a></li><li><a href="#C2"><b>C2</b>中の点検（アプリケーションパスワードで読むだけ）</a></li><li><a href="#C3"><b>C3</b>痕跡のチェック（ログとファイル）</a></li><li><a href="#C4"><b>C4</b>毎日の自動点検にする（慣れてきたら）</a></li></ul></header>
 <p>2026年10月20〜21日に、PHP・Node.js・Chrome の重大な更新が同時に出ました。PHP の穴は AI を使った研究で見つかり、Chrome と Node.js の修正にも AI を使った報告が並んでいます。AI の開発会社の OpenAI は「同じような発見はこれから急に増える」と書いています。</p>
-<p>僕はこの2日間、自分のブログ2サイトとパソコンを AI に点検させました。そのとき実際に投げた指示を、誰でも使える形に直したのがこのプロンプト集です。番号の参考値は 2026年10月22日時点のものです。使うときは、AI に公式ページで最新の番号を確かめさせてください。</p>
+<p>僕はこの2日間、自分のブログとパソコンを AI に点検させました。そのとき実際に投げた指示を、誰でも使える形に直したのがこのプロンプト集です。番号の参考値は 2026年10月22日時点のものです。使うときは、AI に公式ページで最新の番号を確かめさせてください。</p>
 <section id="s2"><h2>使う前の5つの約束</h2>
 <ol>
 <li><strong>点検するのは自分が管理しているものだけ。</strong> 他人のサイトやサーバーを調べるのはやめてください。</li>
@@ -226,7 +226,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
 </section>
 <section id="s41"><h2>C. サイトを運営している人（WordPress）</h2>
 <article class="card" id="C1"><h3><span class="no">C1</span>外からの点検（ログイン不要）</h3>
-<p>僕のサイトでは、AIの教科書のほうで readme.html と xmlrpc.php が外から見えていました。セキュリティ用のヘッダも、2サイトとも入っていませんでした。どちらも点検のあとで塞いでいます。</p>
+<p>僕のサイトでも、readme.html と xmlrpc.php が外から見えていました。セキュリティ用のヘッダも入っていませんでした。どちらも点検のあとで塞いでいます。</p>
 <div class="prompt text"><div class="bar"><span>プロンプト</span><button type="button" data-target="p8">コピー</button></div><pre id="p8">あなたは私が管理している WordPress サイトの点検係です。ログインせずに、外から誰でも見える範囲だけを調べてください。対象は私のサイトだけです: https://example.com
 
 守ること:
@@ -249,7 +249,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
 - 直し方は、私が WordPress の管理画面かサーバーのパネルでやる操作として書く</pre></div>
 </article>
 <article class="card" id="C2"><h3><span class="no">C2</span>中の点検（アプリケーションパスワードで読むだけ）</h3>
-<p>僕のサイトでは、見知らぬ管理者も、見覚えのないプラグインも0件でした。そのかわり、片方のサイトでデータベースのバックアップが1年以上失敗し続けていたのが見つかりました。穴を探すより先に、「何かあったときに戻せるか」を確かめる価値があります。</p>
+<p>僕のサイトでは、見知らぬ管理者も、見覚えのないプラグインも0件でした。そのかわり、データベースのバックアップが1年以上失敗し続けていたのが見つかりました。穴を探すより先に、「何かあったときに戻せるか」を確かめる価値があります。</p>
 <p>準備（自分でやること）:</p>
 <ol>
 <li>WordPress の「ユーザー」→「プロフィール」→「アプリケーションパスワード」で、点検用のパスワードを作る</li>
