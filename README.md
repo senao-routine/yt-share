@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2026-12-31 | [Apple Watch Series 12 レビュー｜AI を毎日使う人の使い方と、フィルムをやめてケースにした本音](https://senao-routine.github.io/yt-share/20261231AppleWatchSeries12.html) | https://senao-routine.github.io/yt-share/20261231AppleWatchSeries12.html |
 | 2026-12-29 | [アプリづくりの頼み文](https://senao-routine.github.io/yt-share/20261230ChatGPTiPhoneApp_gift.html) | https://senao-routine.github.io/yt-share/20261230ChatGPTiPhoneApp_gift.html |
 | 2026-12-29 | [【ChatGPT iPhoneアプリ 作成】iPhoneだけで3本作ってみた｜Macが要るのはどこから？](https://senao-routine.github.io/yt-share/20261230ChatGPTiPhoneApp.html) | https://senao-routine.github.io/yt-share/20261230ChatGPTiPhoneApp.html |
 | 2026-12-29 | [声で書く手元キット](https://senao-routine.github.io/yt-share/20261228Haas_gift.html) | https://senao-routine.github.io/yt-share/20261228Haas_gift.html |
