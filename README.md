@@ -8,6 +8,7 @@ YouTube視聴者向けの配布ページ置き場。URLは動画・概要欄・L
 
 | 公開日 | タイトル | URL |
 |---|---|---|
+| 2027-01-01 | [iPhoneでMacを遠隔操作｜外から家のAIに頼んで、止まったら指で直す無料アプリ【iPhone Duo】](https://senao-routine.github.io/yt-share/20270102SillMacRemote.html) | https://senao-routine.github.io/yt-share/20270102SillMacRemote.html |
 | 2026-12-31 | [Apple Watch Series 12 レビュー｜AI を毎日使う人の使い方と、フィルムをやめてケースにした本音](https://senao-routine.github.io/yt-share/20261231AppleWatchSeries12.html) | https://senao-routine.github.io/yt-share/20261231AppleWatchSeries12.html |
 | 2026-12-31 | [speech.cpp 使い方｜ローカル音声AI4つを名前を伏せて聞き比べ、選んだ声でナレーションを作る](https://senao-routine.github.io/yt-share/20261228speechcpp.html) | https://senao-routine.github.io/yt-share/20261228speechcpp.html |
 | 2026-12-29 | [【ChatGPT iPhoneアプリ 作成】iPhoneだけで3本作ってみた｜Macが要るのはどこから？](https://senao-routine.github.io/yt-share/20261230ChatGPTiPhoneApp.html) | https://senao-routine.github.io/yt-share/20261230ChatGPTiPhoneApp.html |
